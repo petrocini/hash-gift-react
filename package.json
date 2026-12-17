@@ -9,11 +9,11 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "react-dom": "^19.2.1",
     "axios": "^1.13.2",
-    "react": "^19.2.1",
     "crypto-js": "4.2.0",
-    "lucide-react": "0.344.0"
+    "lucide-react": "0.475.0",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1"
   },
   "devDependencies": {
     "@types/node": "^22.14.0",
